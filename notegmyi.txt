@@ -1,0 +1,16 @@
+tarix:2025-10-27
+latpulldown-4 x 8 x 55 
+latpulldown-4 x 8 x 55
+bench press-4 x 8 x 70
+
+tarix:2025-10-30
+latpuldown-4 x 8 x 55
+lat pulldown-4 x 8 x 55
+deadlif-4 x 8 x 100
+triseps-4 x 5 x 890
+
+tarix:2025-10-31
+curl-3 x 6 x 9
+
+tarix:2025-11-01
+legcurl-4 x 8 x 100
